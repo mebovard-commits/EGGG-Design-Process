@@ -158,7 +158,7 @@ def task_input_page(state: State) -> Page:
 def note_input_page(state: State) -> Page:
     return Page(state, [
         Header("Add a Note"),
-        TextArea("Enter_Your_Note", "note"),
+        TextArea("note", "Enter your note"),
         Button("Save Note", add_note)
     ])
 
