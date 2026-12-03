@@ -121,11 +121,21 @@ def save_project(state: State, project_name: str, project_goal: str) -> Page:
 def layers_page(state: State)-> Page:
     return Page(state, [
         Header("Design process Layers"),
-        Text("1. Identify Problem"),
-        Text("2. Research"),
-        Text("3. Design"),
-        Text("4. prototype"),
-        Text("5. Evaluate"),
+        Header("1. Identify Problem"),
+        Text("Understand the problem you are trying to solve. Think about who is experiencing the problem, why it needs to be solved, and what the main goal of your project is."),
+        Text("Questions to consider: 1. What is the problem or need? 2. Who does this problem effect? 3. Why is it important?"),
+        Header("2. Research"),
+        Text("Learn from prior research, existing materials, user evaluations. Identify constarints and metrics you need to meet based on research"),
+        Text("Questions to consider: 1. Who is my target audience? 2. What is the life-cycle of this product? 3. Where might a product like this already exist?"),
+        Header("3. Design"),
+        Text("Spend time generating as many ideas as possible without worrying about perfection, using techniques such as, sketching, mind mapping, or rapid prototyping. Then Choose the Design that best mits with your metrics."),
+        Text("Questions to consider: 1. Which idea is most effective? 2. What materials will I need? 3. What changes can i make?"),
+        Header("4. prototype"),
+        Text("A prototype is an early model or version of your design. Build or create a sample of your solution so you can see how it works in real life."),
+        Text("Questions to consider: 1. Does my prototype work? 2. Could this be more efficient? 3. Is there any unnecessary pieces?"),
+        Header("5. Evaluate"),
+        Text("Evaluate your design by testing it and deciding whether it successfully solves the original problem. Identify what worked well and what could be improved. You may need to return to an earlier step and make changes."),
+        Text("Questions to consider: 1. Did I solve the original problem? 2. Does this solution alligh with my research? 3. Where could I improve?"),
         Button("Home", index)
     ])
 
