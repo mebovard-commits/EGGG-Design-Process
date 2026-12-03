@@ -141,6 +141,7 @@ def notes_page(state:State) ->Page:
             Button("Delete Note",
                    delete_note,
                    [Argument("note_index", note_number)])
+        )
     content.append(Button("Home", index))
     return Page(state, content)
 
