@@ -135,10 +135,21 @@ def notes_page(state:State) ->Page:
         Header("My Project Notes"),
         Button("Add New Note", note_input_page)
     ]
+    for note_number, note in enumerate(state.notes):
+        content.append(Text(note))
+        content.append(
+            Button("Delete Note",
+                   delete_note,
+                   [Argument("note_index", note_number)])
     for note in state.notes:
         content.append(Text(note))
     content.append(Button("Home", index))
     return Page(state, content)
+
+@route
+def delete_note(state: State, note_index: int)-> Page:
+    state.notes.pop(note_index)
+    return notes_page(state)
 
 @route
 def task_input_page(state: State) -> Page:
