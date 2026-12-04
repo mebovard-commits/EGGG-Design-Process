@@ -7,6 +7,49 @@ from dataclasses import dataclass
 hide_debug_information()
 set_website_title("EGG Design Process")
 set_website_framed(False)
+set_website_style("simple")
+add_website_css("""
+#drafter-body-- {
+    background-color: #F7F3E8;
+    color: #354B38;
+    font-family: Arial, sans-serif;
+}
+#drafter-body-- h1 {
+    color: #354B38;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+#drafter-body-- h2 {
+    color: #526B50;
+}
+#drafter-body-- p {
+    color: #354B38;
+    font-size: 16px;
+    line-height: 1.6;
+}
+#drafter-body-- button {
+    background: #526B50;
+    color: white;
+    border: 2px solid #526B50;
+    border-radius: 8px;
+    padding: 10px 18px;
+    font-size: 15px;
+}
+#drafter-body-- button:hover {
+    background: #D6A85F;
+    border-color: #D6A85F;
+    color: #354B38;
+}
+#drafter-body-- input,
+#drafter-body-- textarea,
+#drafter-body-- select {
+    background-color: white;
+    color: #354B38;
+    border: 1px solid #A5B69B;
+    border-radius: 6px;
+    padding: 8px;
+}
+""")
 
 set_site_information(
     author='Madeline Bovard',
